@@ -1,0 +1,8 @@
+# Exclude everything by default
+**
+
+# Allow only the required application files
+!Dockerfile
+!app/
+!app/app.py
+!app/requirements.txt
