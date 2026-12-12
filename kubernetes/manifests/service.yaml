@@ -1,0 +1,20 @@
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: mednova-api
+  namespace: mednova
+  labels:
+    app: mednova-api
+spec:
+  type: ClusterIP
+
+  selector:
+    app: mednova-api
+
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 8000
+

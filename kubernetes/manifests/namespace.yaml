@@ -1,0 +1,9 @@
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mednova
+  labels:
+    app.kubernetes.io/part-of: mednova-platform
+    environment: local
+
